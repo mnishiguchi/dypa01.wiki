@@ -11,7 +11,7 @@ According to the data sheet:
 
 > ... when the lead wire “RX” is hung in air or input high level, sensor will output according to the processing value, which data is more stable and the response time is about 300-500ms
 
-"Tx" (Transmit) and "Rx" (Receive) are relative terms. What is Tx for the sensor is Rx for the processor.
+Tx(Transmit) and Rx(Receive) are relative terms. What is Tx for the sensor is Rx for the processor.
 
 ## Resources
 
