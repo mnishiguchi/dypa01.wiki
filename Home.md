@@ -13,12 +13,31 @@ According to the data sheet:
 
 Tx (Transmit) and Rx (Receive) are relative terms. What is Tx for the sensor is Rx for the processor.
 
-## How to use it with USB
+## Serial ports on Raspberry Pi
 
-???
+```elixir
+# Check config
+cat "/boot/config.txt"
+
+ls "/dev"
+```
+
+```yml
+# rpi0:
+- UART: "ttyAMA0"
+- USB: ??? # Does not seem to work by default
+
+# rpi4:
+- UART: "ttyS0"
+- USB: "ttyUSB0"
+```
+
+## USB to TTL Serial Cable
+
 https://www.adafruit.com/product/954
 
 ## Resources
 
 - [Data sheet](https://cdn-shop.adafruit.com/product-files/4664/4664_datasheet.pdf)
 - [Adafruit catalog](https://www.adafruit.com/product/4664)
+- [The config.txt file | Raspberry Pi documentation](https://www.raspberrypi.org/documentation/computers/config_txt.html)
