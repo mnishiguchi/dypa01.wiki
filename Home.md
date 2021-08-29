@@ -13,6 +13,10 @@ According to the data sheet:
 
 Tx (Transmit) and Rx (Receive) are relative terms. What is Tx for the sensor is Rx for the processor.
 
+## How to use it with USB
+
+???
+
 ## Resources
 
 - [Data sheet](https://cdn-shop.adafruit.com/product-files/4664/4664_datasheet.pdf)
