@@ -16,6 +16,7 @@ Tx (Transmit) and Rx (Receive) are relative terms. What is Tx for the sensor is 
 ## How to use it with USB
 
 ???
+https://www.adafruit.com/product/954
 
 ## Resources
 
